@@ -1,8 +1,11 @@
 """One-line pitch for a bounty-winning AI agent."""
 
-TAGLINE = "You bring the bounty. My agent brings the repo, the receipts, and the win."
+__all__ = ["TAGLINE", "main"]
+
+TAGLINE: str = "You bring the bounty. My agent brings the repo, the receipts, and the win."
 
 
+# Keeps the entry point tidy and easy to scan.
 def main() -> None:
     print(TAGLINE)
 
